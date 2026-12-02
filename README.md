@@ -1,8 +1,9 @@
 # Pitch a Game in One Line
 
-[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/gunawanp-ux/pitch-a-game-20261202/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/gunawanp-ux/pitch-a-game-20261202/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-![Rank](https://img.shields.io/badge/rank-TBD-lightgrey) ![Reward](https://img.shields.io/badge/reward-%242%20shared%20over%205%20places-green)
 
 Entry for the [Pitch a Game in One Line](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57) bounty on make.fun — one line, 140 characters at most, pitching an original game idea to a publisher.
 
